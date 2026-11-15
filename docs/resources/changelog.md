@@ -35,3 +35,7 @@ Added matching menu illustrations and compact gameplay sprites to the [guide](ga
 ### 2026-11-14T16:03:11-06:00 · Sharing catches
 
 Added [Sharing moments people want to talk about](game-bible-guide.md#sharing-moments-people-want-to-talk-about) to Engagement & Feedback. Bryan’s fishing game illustrates a trophy prompt, editable social drafts, a link back to the game, and a comment for the video the player was watching. The site build validated all 14 chapters. [Joe’s feedback](feedback.md#2026-11-14t160212-0600--joe--sharing-catches)
+
+### 2026-11-14T19:35:13-06:00 · Complete playable builds
+
+The [guide](game-bible-guide.md#first-playable-milestone-and-release-scope), skill, and template separate the first playable check from the build people should receive. Agents simulate choices, play the agreed flows in the running build, fix and retest failures, and record what still needs a human playtest. The site build and both Island Post rule tests passed. Checked the updated guide at desktop and phone widths and verified the skill links and template prompts. [Joe’s feedback](feedback.md#2026-11-14t193513-0600--joe--complete-playable-builds)

@@ -72,9 +72,13 @@ As you work through the Bible, bring each reference back when you get to the dec
 
 ### First playable milestone and release scope
 
+Aim to build the most complete game we can within the agreed scope and time. I want the working game to show what AI agents can do, from working through the design to building, playing, and fixing it.
+
+Agree on what people should be able to play at the next handoff or release. For each promised mode, name how players start, what they get to do, how they reach a result, and how they retry, replay, or leave where that applies. For other software, name the complete task and how people recover when something goes wrong.
+
 Decide whether this release is single-player, local multiplayer, or online. When multiplayer belongs to the promise, name the player count and shared activity and carry a small two-player proof through the earlier chapters. Use [Multiplayer & Multi-user Support](#multiplayer--multi-user-support) for the mode, state, hosting, and recovery checks.
 
-Pick one part of the game that has a beginning, a decision, and an outcome the player can see. Write down the scenes and rules needed to get them through it, along with how they'll open the game. Keep the other ideas in the plan so you can come back to them after seeing how the first part plays.
+Pick the earliest playable check that can answer a question or prove that the rules, controls, and assets work together. Write down what that check proves and what still has to work before you put the build in someone's hands. Have agents use the result to build out the rest of the agreed flow. Reuse the game's rules, assets, and checks as you go so each pass moves the same build closer to something people can play.
 
 Describe the experience you're aiming for from the player's seat. What do they notice, what do they expect will happen, and why does the outcome matter to them? On the Dock, I want a new player to feel like they worked out a dry route by reading the terrain. I'd watch which way they go and ask what led them there. If they reach Mina dry but say they guessed, I'd check the route cues before I spend time making more deliveries. Carry the prediction and the decision it could change into [Design Document](#open-design-decisions).
 
@@ -86,7 +90,7 @@ When the questions will take more than one session or one answer changes what we
 
 ### Complete when
 
-I can find the repository, the folder map, and the scope notes in Git. From those notes, I can tell who we're building for, how they'll use what we're making, what belongs in the first release, and what we'd need to see to call it a good first try. I can find the sources and similar projects we reviewed, see what they tell us about the scope, and find the questions we want to bring into later chapters.
+I can find the repository, the folder map, and the scope notes in Git. From those notes, I can tell who we're building for, how they'll use what we're making, what the early playable check will prove, and what people can expect to play at the next handoff and release. I can find the sources and similar projects we reviewed, see what they tell us about the scope, and find the questions we want to bring into later chapters.
 
 I can see the visual direction the creator confirmed and read which details they want to carry into the interface and assets.
 
@@ -127,6 +131,8 @@ If the game mixes private scenes with shared online spaces, write the transition
 I keep the questions that still affect the game close to the rules they touch. Maybe we're deciding between tapping a destination and holding a direction on a phone. Put both controls on the same short route and see where players hesitate or overshoot. The comparison gives us something to talk about before we write the control into every scene.
 
 If a question about the defining action could change the rules, cues, or scope, try the smallest version that can answer it before building the art or scenes that depend on it. A paper map and a token can show what a player knows before choosing and what the rule gives them afterward. If the question is about timing, controls, or the feel of the action, make a rough playable version with enough of the cue and input to test that question.
+
+Have an agent walk through plausible choices before building the parts that depend on them. Start from the same state and follow each choice through its outcome, including a miss and recovery where they apply. Use what the simulation turns up to choose cases for the sandbox and questions for people to try.
 
 While the idea is still open, try different ways to create the experience. When you're trying to learn why one version fails, compare one change at a time from the same starting state with the same task. Give an intended player a neutral task, watch what they do, and ask what led to their choice. Record what you keep, change, or still need to learn. Carry the chosen behavior into the existing [Development Sandbox](#development-sandbox) to check it with the actual runtime assets and rules.
 
@@ -413,6 +419,8 @@ Link the scene to its rules in the Design Document and to the art, sound, object
 
 ### Playtest criteria, observations, fixes, and result
 
+Before handing the build to players, have an agent launch it and use the controls a player gets. Play the agreed flow for each mode in the playtest, from entry through the result and replay or exit. Try a failure and a retry where they apply. Fix and rerun the cases that fail. Record which build and target the agent exercised, what happened, and what still needs a person or a device the agent couldn't use.
+
 Bring the player prediction from Vision & Scope and any early test from Design Document. Give an intended player a neutral task and let them try it before you explain the controls or the route. Note the build, device and input, what they did or said, and any help you gave. Then write down what you think explains the observation and what you'd keep, change, or test next. If they skip a branch, leave that observation open or run a separate check from that state.
 
 Once you change the scene, ask someone who hasn't seen it to try that part on the intended controls when first impressions matter. They can show whether the change helped without remembering where you told the last player to look. Use [Game Quality Control](game-quality-control.md#set-the-bar) for the test criteria and [Engagement & Feedback](#what-people-said-or-did) for the observation record.
@@ -427,7 +435,7 @@ A player can go from the start of the scene to an outcome, recover where they ne
 
 1. Take the assembled scenes, applicable playtest fixes, and supported targets.
 2. Produce a versioned package or staged browser build and steps to get from a clean checkout to that build.
-3. Launch the exact candidate on each target and play the core route through its outcome. Link the build and results to Demo, Manual & Wiki. Send regressions back to the owning scene or component.
+3. Launch the exact candidate on each target and play the agreed flow for each mode it supports. Link the build and results to Demo, Manual & Wiki. Send regressions back to the owning scene or component.
 
 Once I can play the scenes on their own, I want a build I can hand to somebody. I should be able to open it the way they will and get all the way through what we're releasing. It's easy to miss a map that never made it into the export when the engine has been loading it from your project folder the whole time.
 
@@ -441,11 +449,11 @@ For an installable game, package the assets and dependencies with it and try the
 
 ### Playthrough and evidence
 
-Start a new game and use the controls you expect players to use. Finish a full turn, follow the scene transitions, and try getting back on track after a failure. If there's a save, quit and reopen the game to see if it picks up where you left off. Keep the build ID, package or URL, target, and what you saw. If you fix something, make a new build and repeat the affected parts of the playthrough.
+Start a new game from the packaged build and use the controls you expect players to use. Play each mode in the release through its agreed start, result, and replay or exit. Try getting back on track after a failure. If there's a save, quit and reopen the game to see if it picks up where you left off. Keep the build ID, package or URL, target, and what you saw. If you fix something, make a new build and repeat the affected parts of the playthrough.
 
 ### Complete when
 
-I can repeat the build, open or install it on each target we're shipping, and play through the core loop. I have a record of the build that passed and can use it for the manual and screenshots.
+I can repeat the build, open or install it on each target we're shipping, and play the agreed flow for each release mode. I have a record of the build that passed and can use it for the manual and screenshots.
 
 ## Demo, Manual & Wiki
 

@@ -30,7 +30,8 @@ Include relevant open-source and closed-source games, apps, products, or service
 
 ### First playable milestone and release scope
 
-- First playable milestone and release scope:
+- First playable check, the question it answers, and what that check leaves to build:
+- Agreed scope for the next handoff and release, including the complete flow for each promised mode or workflow:
 - Intended experience at the defining moment, expected player behavior, and an observation that would reopen a decision:
 - Open decisions and Wayfinder map link, if used:
 
@@ -111,6 +112,7 @@ Link the playable scene, observed task, and retest for the next build.
 
 - For each scene: entry, player objective, actions, dialogue, outcomes, and transitions:
 - Mechanics and assets used:
+- Agent playthrough before handing the build to players: build, target, flows exercised, fixes and retests, and remaining checks:
 - Playtest: link the prediction and any early test. Record player fit, task, build, device and input, observed actions or words, help, and what you kept, changed, or will retest.
 
 ## Build and Play the Game

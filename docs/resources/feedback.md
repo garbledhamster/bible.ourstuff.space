@@ -29,3 +29,9 @@ Append every item in the order it was entered. Use an ISO 8601 date and time wit
 **Paraphrase.** Let players show off their catches and link friends back to Bryan’s game. Prepare editable posts for X, Facebook, and Instagram, and call attention to sharing when they land a trophy fish. If a catch-related YouTube video is showing, prepare a comment with the catch details and room for the player’s own words. Add the idea to Engagement & Feedback and give the prototype its own chat.
 
 [Follow-up in Engagement & Feedback](game-bible-guide.md#sharing-moments-people-want-to-talk-about)
+
+### 2026-11-14T19:35:13-06:00 · Joe · Complete playable builds
+
+**Paraphrase.** Aim for the most complete game we can build within the agreed scope and time. Use agents to build it efficiently so the working game shows what AI can do in developing games and other software.
+
+[Follow-up in Vision & Scope](game-bible-guide.md#first-playable-milestone-and-release-scope)
