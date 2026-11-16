@@ -192,6 +192,8 @@ When I look at a screen, I want everything on it to feel like it was meant to be
 
 Take one core workflow from the Design Document and sketch it from the first screen to the outcome. At each step, ask what the person needs to see, what they'll try next, and what they need to know after they act. Keep frequent actions and important status in view. Put the action next to the thing it acts on, and put a recovery action next to the problem it solves.
 
+For repeating lists and grids, sketch the default view and the actions revealed for one active item. Apply [Joe’s rule for revealing item actions](joes-notes.md#reveal-item-actions-when-needed) and check the pointer, keyboard, and touch paths.
+
 ### Start screen
 
 Design what players see when they open the game. Use the title, art, and motion to show what kind of game it is, and make the first action easy to find. Sketch what a new player sees and what a returning player sees when they have a saved game. Name where Play, mode selection, and Continue lead. If you use an opening animation, decide how someone can start or skip it. Check the title, controls, and focus at the smallest supported screen size.

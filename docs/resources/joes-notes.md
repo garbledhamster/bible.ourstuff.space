@@ -9,6 +9,10 @@ Once we know what we want to build, I want the agent to use `to-spec`, then `to-
 
 Build the interface around symbols, icons, and short keywords unless the game is text-based or relies on text to play. Let players hover, focus, or press and hold to see what something means. Put longer explanations in How to Play and in the descriptions for individual items.
 
+### Reveal item actions when needed
+
+Keep what people need for the current task visible. In a list or grid, show secondary actions like Edit on the item someone is working with. Reveal them on hover or keyboard focus. On touch screens, give people a clear way to select the item or open its actions. Check the list at rest and with one item active on desktop and phone.
+
 ### Put the game’s art in its menus
 
 When we design a new game interface, use Impeccable to figure out how it should work and ImageGen to draw ideas that feel like that game. Put the concepts on an actual game screen so I can see how the controls, art and play fit together. [Interface concept workflow](game-bible-guide.md#make-the-interface-part-of-the-art).
