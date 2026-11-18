@@ -1,6 +1,6 @@
-# Project Bible
+# Builder project resources
 
-Clone this repository to get the [Project Bible skill](docs/resources/project-bible/SKILL.md) and its resources together. Codex discovers Project Bible, Auto Grill, and Auto Plan through the checked-in links in `.agents/skills/`. For a standalone copy, [download Auto Plan](https://bible.ourstuff.space/resources/auto-plan.zip). To use it in a game or app repository, see [Set up and update a project Bible](docs/AGENTS.md).
+Clone this repository to get the [Builder project workflow](docs/resources/project-bible/SKILL.md) and its resources together. Codex discovers the Builder project workflow, Auto Grill, and Auto Plan through the checked-in links in `.agents/skills/`. For a standalone copy, [download Auto Plan](https://bible.ourstuff.space/resources/auto-plan.zip). To use it in a game or app repository, see [Set up and update a Builder project](docs/AGENTS.md).
 
 Edit the source in `docs/`. The site and the agent skill use the same chapter guide in `docs/resources/game-bible-guide.md`. Add design notes to `docs/resources/joes-notes.md`. Add new agent resources to `docs/resources/agent-index.md` so readers and agents can find them from the live index. The browser reader opens files from `docs/` through `read.html?file=/path/to/file.md`. Keep the raw Markdown URLs for agents and downloads.
 
@@ -14,4 +14,4 @@ The Island Post example lives in `examples/island-post/`. The site build package
 
 Pushing to `main` builds and publishes `dist/` to [bible.ourstuff.space](https://bible.ourstuff.space/) through the **Publish Bible** workflow. Check the run in GitHub Actions after a release.
 
-The Pages build publishes its Git revision at `/version.json`. Private Project Bible readers use it to compare their installed shared copy with the published release. See [reader setup](tools/bible-reader/README.md).
+The Pages build publishes its Git revision at `/version.json`. Private Builder project readers use it to compare their installed shared copy with the published release. See [reader setup](tools/bible-reader/README.md).

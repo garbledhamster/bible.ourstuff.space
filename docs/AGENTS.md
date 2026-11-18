@@ -1,6 +1,6 @@
-# Use the Project Bible in your project
+# Use Builder resources in your project
 
-The [Project Bible](https://bible.ourstuff.space/) has a shared chapter guide, templates, design notes, and assets. Keep a local copy linked to the main repository so you can bring those files up to date while your game's decisions, code, and art stay in your own project.
+The [Builder project workflow](https://bible.ourstuff.space/) has a shared chapter guide, templates, design notes, and assets. Keep a local copy linked to the main repository so you can bring those files up to date while your game's decisions, code, and art stay in your own project.
 
 ## Set up the project copy
 
@@ -19,12 +19,12 @@ The [Project Bible](https://bible.ourstuff.space/) has a shared chapter guide, t
    ```
 
    Add a pointer to the same `SKILL.md` from the project's root `AGENTS.md` so other agents can read it directly. Use the equivalent relative path if the submodule is elsewhere.
-4. Copy the [Bible template](resources/game-bible-template.md) from `docs/bible-upstream/docs/resources/game-bible-template.md` to `docs/game-bible.md` if the project needs a Bible. Keep an existing Project Bible and its decisions. Edit the existing Markdown in place. Use the shared chapter guide to work through the project copy, starting with Vision & Scope for a new game.
+4. Copy the [project template](resources/game-bible-template.md) from `docs/bible-upstream/docs/resources/game-bible-template.md` to `docs/game-bible.md` if you need to start the project overview. Keep the existing overview and decisions when present. Edit the existing Markdown in place. Use the shared chapter guide to work through the project copy, starting with Vision & Scope for a new game.
 5. Keep the Work mode, lifecycle level, and stage at the top of the project Bible. A new idea starts with `**Current phase:** Explore`, `**Lifecycle level:** Identification`, and `**Stage:** Initial exploration`. For existing projects, use their release evidence to set the level and stage. See [Work modes](resources/project-phases.md).
 6. Keep the live checklist in the project checkout at `docs/task-list.md` or use the existing checklist path. If you need a new checklist, start with the [Task List template](resources/task-list-template.md) and fill it with work for the current release. Link it beside **Joe’s Notes** in Tutorial or Get Started. Follow [Work through the Task List](resources/task-list-workflow.md) for agent edits, blockers, and Changelog.
 7. Record the paths in the project’s README. Commit `.gitmodules`, the submodule revision, the skill link, and the project documents you reviewed. A teammate can run `git clone --recurse-submodules <project-url>` to get the project and its skill, or run `git submodule update --init -- docs/bible-upstream` from an existing checkout. Open a new Codex session from the project root after initialization.
 
-For a new project, follow the [Vision & Scope kickoff](resources/game-bible-guide.md) with Project Bible and Grill with Docs.
+For a new project, follow the [Vision & Scope kickoff](resources/game-bible-guide.md) with the Builder project workflow and Grill with Docs.
 
 ## Refresh the shared Bible
 
@@ -39,7 +39,7 @@ git diff --submodule=log -- docs/bible-upstream
 
 Use `restore` in place of `update` to return to the locally backed-up revision. The updater checks for local edits before changing the checkout.
 
-The refresh gives you the updated skill, guide, templates, and shared assets at the same paths. Pick up from the current decision and evidence in your own Bible and apply the new guidance when it helps with that work. Keep your existing Bible, notes, task list, art, and saves in place. The template is for starting a new Bible. Make project edits in the existing project files. Reload the local reader to see the updated Markdown. Use **Project Bible** as the main heading and show the project name on the next line. Stage and commit `docs/bible-upstream` to record the new shared revision for the team.
+The refresh gives you the updated skill, guide, templates, and shared assets at the same paths. Pick up from the current decision and evidence in your own project and apply the new guidance when it helps with that work. Keep your existing project overview, notes, task list, art, and saves in place. The template is for starting a new project. Make project edits in the existing project files. Reload the local reader to see the updated Markdown. Use the project’s own name as the main heading. Stage and commit `docs/bible-upstream` to record the new shared revision for the team.
 
 A direct clone of the shared Bible already has the Codex skill link. Find the live skill, templates, and downloads in the [agent resource index](resources/agent-index.md). To preview the shared site locally, run `npm ci` and `npm run build` from `docs/bible-upstream` and serve its `dist/` directory.
 
