@@ -17,11 +17,11 @@ Save the original full-resolution file with the owning chapter and link to it fr
 
 For browser screenshots, set the browser to the intended CSS viewport and capture at a device pixel ratio of 2. A 1,440 × 900 CSS viewport should produce a 2,880 × 1,800 image. Capture the phone at its own viewport, then show both views side by side when they help explain the same responsive design. Keep the individual captures available at full size.
 
-For generated art, diagrams, and other Bible graphics, author or export at the native resolution and aspect ratio the scene, page, or placement needs. Keep the original artwork or editable source when available. If a source is too small to show the needed detail, recapture, re-export, or regenerate it at the right size. Enlarging a small file doesn’t add detail.
+For generated art, diagrams, and other project graphics, author or export at the native resolution and aspect ratio the scene, page, or placement needs. Keep the original artwork or editable source when available. If a source is too small to show the needed detail, recapture, re-export, or regenerate it at the right size. Enlarging a small file doesn’t add detail.
 
 ## Keep build tickets easy to open
 
-Put the complete ticket ID beside the panel or choice it belongs to. In the Project Bible reader, highlight the full ID in a chapter or project document to read the ticket in place. Use the ticket buttons in Work queue and Build handoff when you’re starting from the task sheet. A project board that runs the shared ticket viewer can use the same selection behavior. [Choose how to read a chapter](project-phases.md#choose-how-to-read-a-chapter)
+Put the complete ticket ID beside the panel or choice it belongs to. In the Builder project reader, highlight the full ID in a chapter or project document to read the ticket in place. Use the ticket buttons in Work queue and Build handoff when you’re starting from the task sheet. A project board that runs the shared ticket viewer can use the same selection behavior. [Choose how to read a chapter](project-phases.md#choose-how-to-read-a-chapter)
 
 ## Make approval usable in Build
 

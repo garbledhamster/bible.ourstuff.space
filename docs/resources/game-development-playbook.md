@@ -1,13 +1,13 @@
 # Game Development Playbook draft
 
-Use the Project Bible template to record the project's decisions, working artifacts, and evidence. When resuming, read the current stage and identify the next decision or check.
+Use the Builder project template to record the project's decisions, working artifacts, and evidence. When resuming, read the current stage and identify the next decision or check.
 
-For a new Project Bible, follow the [Vision & Scope kickoff](game-bible-guide.md) with Project Bible and Grill with Docs.
+For a new Builder project, follow the [Vision & Scope kickoff](game-bible-guide.md) with Builder project and Grill with Docs.
 
 When an idea is ready to build, fill in the [game spec template](game-spec-template.md) and use the [preset ticket list](game-tickets/README.md) to create the work in dependency order. Record evidence against the chapter’s completion checks. Follow [the chapter sequence and image requirements](game-bible-guide.md#carry-the-work-through-the-chapters).
 
 1. Establish the player promise, initial scope, and rough scene roadmap. Record engine, audience, documentation, distribution, and potential update decisions at the level needed now.
-2. Work through unresolved design decisions in rounds. Use the chat pop-out, lead with the recommended option and its reason, and offer realistic alternatives. Update the Bible and complete the agreed preparation between rounds. Use [UI & UX Design](game-bible-guide.md#ui--ux-design) to sketch the core workflow, set interface standards, and name the artwork and states each control or frame needs. Carry that list into [Engine & Assets](game-bible-guide.md#engine--assets), create the files, and plan the checks you’ll use once it runs.
+2. Work through unresolved design decisions in rounds. Use the chat pop-out, lead with the recommended option and its reason, and offer realistic alternatives. Update the project and complete the agreed preparation between rounds. Use [UI & UX Design](game-bible-guide.md#ui--ux-design) to sketch the core workflow, set interface standards, and name the artwork and states each control or frame needs. Carry that list into [Engine & Assets](game-bible-guide.md#engine--assets), create the files, and plan the checks you’ll use once it runs.
 3. Produce the main runtime assets from Vision & Scope and UI & UX Design in [Engine & Assets](game-bible-guide.md#engine--assets). Embed the images and verify the imported art at play size.
 4. Build one dedicated development sandbox scene with a direct way for contributors to open it. Put the release’s mechanics, assets, controls, objects, and outcomes within reach. Play the cases in the scene by using objects and controls that run the actual game rules. Give each case a named starting state, a reset, and an observable pass criterion. Cover every release mechanic, every dialogue branch through the NPC roster picker when the game has NPCs, and the other checks that apply in the [Development Sandbox chapter](game-bible-guide.md#development-sandbox). Record the results before assembling the player scenes.
 5. Script, assemble, and playtest one scene at a time. Use Game Quality Control to record what players can do.
@@ -16,13 +16,13 @@ When an idea is ready to build, fill in the [game spec template](game-spec-templ
 8. Show contributors how to start the game, use the sandbox, and verify changes. Run updates and DLC through the affected steps.
 9. Set up intake before you need it. Decide how prospects, players, and customers can reach you, who replies, and how you’ll record what they say. Review the feedback after a playtest or release, follow up, and take the evidence that changes the next cycle back to Vision and Scope.
 
-Use the [Project Bible guide](game-bible-guide.md) for the complete chapter instructions and examples.
+Use the [Builder chapter guide](game-bible-guide.md) for the complete chapter instructions and examples.
 
 ## Work through open decisions
 
-Use **Wayfinder** when a release has questions that span sessions or block other decisions. Start from the [Vision & Scope open decisions](game-bible-guide.md#open-decisions). Give the effort a destination, put answerable questions on decision tickets in the project's existing tracker, and record which questions depend on which answers. If there's no tracker, use local Markdown. Keep one map and link it from the project Bible. Work the next ready question with the evidence it needs. Use Grill with Docs when the owner can answer through discussion. If the answer depends on how the defining action plays, use the [early test in Design Document](game-bible-guide.md#open-design-decisions) before committing the work that depends on it.
+Use **Wayfinder** when a release has questions that span sessions or block other decisions. Start from the [Vision & Scope open decisions](game-bible-guide.md#open-decisions). Give the effort a destination, put answerable questions on decision tickets in the project's existing tracker, and record which questions depend on which answers. If there's no tracker, use local Markdown. Keep one map and link it from the project overview. Work the next ready question with the evidence it needs. Use Grill with Docs when the owner can answer through discussion. If the answer depends on how the defining action plays, use the [early test in Design Document](game-bible-guide.md#open-design-decisions) before committing the work that depends on it.
 
-Once a decision is settled, record the answer, reason, and evidence in the relevant Bible chapter. Close the decision ticket with a link there and add a one-line summary to the map. When the way is clear, use the release spec and build tickets for the work people can now do.
+Once a decision is settled, record the answer, reason, and evidence in the relevant project chapter. Close the decision ticket with a link there and add a one-line summary to the map. When the way is clear, use the release spec and build tickets for the work people can now do.
 
 ## Try one live design decision
 

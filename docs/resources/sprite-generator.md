@@ -1,8 +1,8 @@
 # Sprite Generator
 
-Open **Sprite Generator** from the footer of an enabled private Project Bible reader. The editor shows which project and set you’re working on and whether your changes are saved.
+Open **Sprite Generator** from the footer of an enabled private Builder project reader. The editor shows which project and set you’re working on and whether your changes are saved.
 
-Choose a saved set or create a new one. Import transparent PNGs for the artwork you already have. Keep the artwork and set in the project's own workspace so a Bible update doesn’t overwrite them.
+Choose a saved set or create a new one. Import transparent PNGs for the artwork you already have. Keep the artwork and set in the project's own workspace so a project update doesn’t overwrite them.
 
 ## Check a part on a character
 
@@ -28,4 +28,4 @@ Use **Download editable bundle** in the set library when another project needs t
 
 ## Installation
 
-This tool uses the shared Bible checkout and an explicitly enabled private reader. Follow the [private reader setup instructions](https://github.com/garbledhamster/bible.ourstuff.space/blob/main/tools/bible-reader/README.md#sprite-generator) to point each reader at its project-owned sprite workspace and start the updated reader server.
+This tool uses the shared guide checkout and an explicitly enabled private reader. Follow the [private reader setup instructions](https://github.com/garbledhamster/bible.ourstuff.space/blob/main/tools/bible-reader/README.md#sprite-generator) to point each reader at its project-owned sprite workspace and start the updated reader server.

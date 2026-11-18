@@ -1,6 +1,6 @@
 # Work modes
 
-Choose the Work mode that fits what you want to do now. In a private project reader, open **Work mode** below the project name, choose a mode, and select **Set Work mode**. The reader saves it in the project’s Bible and shows a prompt you can copy into a chat. You can reopen the prompt from the same modal.
+Choose the Work mode that fits what you want to do now. In a private project reader, open **Work mode** below the project name, choose a mode, and select **Set Work mode**. The reader saves it in the project overview and shows a prompt you can copy into a chat. You can reopen the prompt from the same modal.
 
 A mode tells the agent how to approach the work. A chapter tells you where the decision, task, or result belongs. You can switch from Build back to Grilling to revisit a decision, then return to Build. Use the recorded tasks and evidence to see how far the release has come.
 
@@ -18,7 +18,7 @@ You can switch to any mode at any time. The Work mode lives above the chapters i
 
 ## Lifecycle level and stage
 
-Record the Bible’s **Lifecycle level** as Identification, Planning, Staging, Building / Execution, or Closing. Record its **Stage** as the current milestone or progress within that level. For example, a release can be at Planning, with the release definition in progress, while the team uses Grilling to resolve one more decision. Use the actual release and evidence to set these fields. Changing Work mode does not change them.
+Record the project’s **Lifecycle level** as Identification, Planning, Staging, Building / Execution, or Closing. Record its **Stage** as the current milestone or progress within that level. For example, a release can be at Planning, with the release definition in progress, while the team uses Grilling to resolve one more decision. Use the actual release and evidence to set these fields. Changing Work mode does not change them.
 
 ## Choose how to read a chapter
 
@@ -34,11 +34,11 @@ Switching layouts displays the same chapter and task records. The **Tasks** tab 
 
 ## Start to finish
 
-1. Find or create your project folder and follow the [setup instructions](../AGENTS.md) to initialize the repository, install the shared Bible, and set up the project Bible and task list.
+1. Find or create your project folder and follow the [setup instructions](../AGENTS.md) to initialize the repository, install the shared projects, and set up the project overview and task list.
 2. Set the current release and choose a Work mode. Start at [Vision & Scope](game-bible-guide.md#vision--scope), and work through the chapters that apply in order.
 3. Capture Explore findings as proposals, save the Grilling decisions, and turn them into tasks in Plan. Draft the applicable chapters and take them into Concept Generation. Show the intended results in each chapter’s concept page and record which visuals the creator approved.
 4. In Build, update the owning chapter as each piece takes shape. Record what you built, what changed from the plan, and what you verified before moving on. Link the relevant task or artifact and name the next action and owner.
-5. Use the checks below when deciding what work to do next. If a new finding changes an earlier decision, reopen that decision and repeat the affected work. Keep the next action visible in the Bible.
+5. Use the checks below when deciding what work to do next. If a new finding changes an earlier decision, reopen that decision and repeat the affected work. Keep the next action visible in the project.
 
 For example, in Zoo Helper, the visitor queue starts with a decision about what a child should see and hear. Plan turns it into a task with starting conditions and expected results. Before building, write the agreed cue and queue rules into the relevant chapters. As the queue becomes playable and resettable, add the actual behavior, playable build, and sandbox findings. Testing watches a child try it and checks the cue with sound off. Maintenance links any later fix to the observation that prompted it.
 
@@ -53,7 +53,7 @@ Use Explore when you have an early idea, a chapter feels thin, or feedback shows
 
 ## Grilling
 
-Explore options and gather enough evidence to discuss them. Work through the applicable chapters with the creator. Use Grill with Docs to make decisions about what you’re trying to make and what people should experience. Link the complete [grilling record](auto-grill/SKILL.md#record-the-whole-interview) from the Bible. Keep who asked, who recommended each option, who answered and what was decided. Save the current decision in its chapter. Bring any question number back to the conversation to discuss it, add your own answer or take over the remaining interview. Move to Plan when you have enough decisions to describe the release and identify what still needs an answer.
+Explore options and gather enough evidence to discuss them. Work through the applicable chapters with the creator. Use Grill with Docs to make decisions about what you’re trying to make and what people should experience. Link the complete [grilling record](auto-grill/SKILL.md#record-the-whole-interview) from the project. Keep who asked, who recommended each option, who answered and what was decided. Save the current decision in its chapter. Bring any question number back to the conversation to discuss it, add your own answer or take over the remaining interview. Move to Plan when you have enough decisions to describe the release and identify what still needs an answer.
 
 ## Plan
 

@@ -9,9 +9,9 @@
 
 ## Give the project a home
 
-1. Decide where you'll keep the project's files. In the Desktop Manager, use **New Bible** to start from the template. If you already have a project Bible in a working folder, use **Add Existing**. You can also [set up the Markdown files in a project repository](../../AGENTS.md) and work in your own editor.
+1. Decide where you'll keep the project's files. In the Desktop Manager, use **New project** to start from the template. If you already have a project overview in a working folder, use **Add Existing**. You can also [set up the Markdown files in a project repository](../../AGENTS.md) and work in your own editor.
 2. Open **Vision & Scope**. Write who the project is for, what they should be able to do, and what would tell you the first release is ready. Name one thing you can try soon.
-3. Keep the Bible and Task List in that folder. Link sketches, builds, feedback, and other evidence from the chapter where someone would need them.
+3. Keep the project and Task List in that folder. Link sketches, builds, feedback, and other evidence from the chapter where someone would need them.
 
 In Harbor Notes, the first outcome is small enough to walk through. A volunteer can start at the north pier, find the tide board, and leave a reading the next crew can find.
 
@@ -35,4 +35,4 @@ For Harbor Notes, a usable task is “Walk from the north pier to the tide board
 
 Try the task in the way a real user would. If a volunteer misses the reading, record where they looked and what happened. Update the owning chapter if the instructions or route change. Close the ticket after the result passes and link the result. Record incoming observations in **Feedback** and meaningful verified changes in **Changelog**.
 
-Before stepping away, leave one concrete next action in the Bible. When you return, reopen that chapter, read the decision and latest result, and pick up the task there. [Task List workflow](../task-list-workflow.md)
+Before stepping away, leave one concrete next action in the project. When you return, reopen that chapter, read the decision and latest result, and pick up the task there. [Task List workflow](../task-list-workflow.md)

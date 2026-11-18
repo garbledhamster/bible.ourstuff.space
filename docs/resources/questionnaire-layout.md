@@ -1,4 +1,4 @@
-# Project Bible questionnaire layout
+# Builder questionnaire layout
 
 Use this layout when a contributor needs to read a shared project update before answering a round. The example uses a fictional project and contributors. Follow [Contributor Training](game-bible-guide.md#coordinate-contributors-in-rounds) for what to share, where to save each round, and how to carry decisions forward.
 
@@ -10,11 +10,11 @@ Open at full size: [Desktop](questionnaire/desktop.png) · [Phone](questionnaire
 
 Lead with the recipient’s name. Keep the project name nearby, then show the current round number and title in a compact picker with the estimated time beside it or just below it. Opening the picker reveals the rounds the recipient can access. Mark the selected round, and update the round content and action together when they choose another one. Let contributors revisit their own earlier answers through the authorized history.
 
-The built-in **Grilling** session picker lists sessions across the Bible. A crew questionnaire’s picker lists rounds within that crew questionnaire. Use round numbers and names on the recipient form so contributors can tell which set of questions they’re opening.
+The built-in **Grilling** session picker lists sessions across the project. A crew questionnaire’s picker lists rounds within that crew questionnaire. Use round numbers and names on the recipient form so contributors can tell which set of questions they’re opening.
 
 ## Put shared context in a conversation
 
-Use a clear heading such as **Shared project update** and a sentence that says why the contributor is seeing it. Match the Project Bible 2.0 reader. Use its dark masthead, lavender chapter titles, pale paper, dark ink, and thin lavender rules. Keep Instrument Serif for display titles and DM Sans for controls and form text. Use deep purple for the primary action and gold to mark the selected round.
+Use a clear heading such as **Shared project update** and a sentence that says why the contributor is seeing it. Match the Builder reader. Use its dark masthead, lavender chapter titles, pale paper, dark ink, and thin lavender rules. Keep Instrument Serif for display titles and DM Sans for controls and form text. Use deep purple for the primary action and gold to mark the selected round.
 
 | Whose update | Placement | What the reader sees |
 | --- | --- | --- |

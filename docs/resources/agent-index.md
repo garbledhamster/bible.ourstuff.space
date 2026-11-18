@@ -1,8 +1,8 @@
-# Project Bible agent resource index
+# Builder agent resource index
 
-Clone the Bible to get the [Project Bible skill](project-bible/SKILL.md), guide, templates, and example together. Codex discovers the skill from the Bible checkout. Follow the setup instructions below to expose it from a game or app that uses the Bible as a submodule. The skill works from that project’s Bible and checkout when it helps you through a chapter.
+Clone the project to get the [Builder project workflow](project-bible/SKILL.md), guide, templates, and example together. Codex discovers the skill from the project checkout. Follow the setup instructions below to expose it from a game or app that uses the project as a submodule. The skill works from that project overview and checkout when it helps you through a chapter.
 
-- [Set up and update a project Bible](../AGENTS.md) — clone the shared guide and assets into your game repository.
+- [Set up and update a project overview](../AGENTS.md) — clone the shared guide and assets into your game repository.
 - [Work modes](project-phases.md) — Explore, Grilling, Plan, Concept Generation, Build, Testing, and Maintenance.
 - [Chapter concept boards](concept-boards.md) — show one lead outcome and four supporting panels before Build, and [keep full-resolution artwork](concept-boards.md#keep-full-resolution-artwork).
 - [Questionnaire layout](questionnaire-layout.md) — see the round picker, shared conversation, and bottom action on desktop and phone.
@@ -11,8 +11,8 @@ Clone the Bible to get the [Project Bible skill](project-bible/SKILL.md), guide,
 - [Joe’s Notes](joes-notes.md) — quick design notes for games and software.
 - [Work through the Task List](task-list-workflow.md) — pick up tasks, manage blockers and assignees, and record verified changes.
 - [Task List template](task-list-template.md) and [Island Post checklist](island-post/task-list.md).
-- [Project Bible template](game-bible-template.md) — reusable outline with chapter prompts.
-- [Project Bible guide](game-bible-guide.md) — shared Markdown for the site and skill, with chapter instructions, completion checks, and examples.
+- [Builder project template](game-bible-template.md) — reusable outline with chapter prompts.
+- [Builder chapter guide](game-bible-guide.md) — shared Markdown for the site and skill, with chapter instructions, completion checks, and examples.
 - [Sprite Generator](sprite-generator.md) — place parts, review proposals, and combine or export frames in an enabled private reader.
 - [Sprite sheet workflow](sprite-sheets.md) — turn the chosen character into action/direction animations and verify them in the engine.
 - [Interactive objects and asset inventory](game-bible-guide.md#make-objects-the-player-can-use) — give usable objects their own files and prove their fit with the character in the sandbox.
@@ -28,7 +28,7 @@ Clone the Bible to get the [Project Bible skill](project-bible/SKILL.md), guide,
 - [Game Quality Control skill source](game-quality-control.md) — readable instructions.
 - [Game Quality Control skill package](game-quality-control.zip) — downloadable ZIP. [Read the agent configuration](game-quality-control-agent.yaml).
 
-## Wayfinding with the Project Bible
+## Wayfinding with the Builder project
 
 - [Wayfinder in Vision & Scope](game-development-playbook.md#work-through-open-decisions) — use the `wayfinder` skill to map open questions that take several sessions or depend on one another.
 - [Design Wayfinder in UI & UX Design](game-development-playbook.md#try-one-live-design-decision) — use the `design-wayfinder` skill to try one interface choice in the project and decide after using it.
@@ -45,7 +45,7 @@ Clone the Bible to get the [Project Bible skill](project-bible/SKILL.md), guide,
 ## Plugins
 
 - **Game Studio** — use the browser-game specialists if the agent's environment already provides this plugin.
-- **Project Bible plugin** — optional future packaging. The template, workflow draft, and quality-control package are linked above.
+- **Builder plugin** — optional future packaging. The template, workflow draft, and quality-control package are linked above.
 
 ## Public guides and projects
 

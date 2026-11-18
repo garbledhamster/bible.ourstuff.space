@@ -1,9 +1,9 @@
 ---
 name: game-bible
-description: Legacy entry point for the Project Bible skill.
+description: Legacy entry point for the Builder project workflow.
 disable-model-invocation: true
 ---
 
-# Project Bible
+# Builder project workflow
 
-Use the [Project Bible skill](../project-bible/SKILL.md). This path remains available for existing links.
+Use the [Builder project workflow](../project-bible/SKILL.md). This path remains available for existing links.

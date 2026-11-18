@@ -1,8 +1,8 @@
-# Project Bible guide
+# Builder chapter guide
 
 I put this guide together for the way I want to build games with people and with agents. I want to be able to open the project, see what we're trying to make, and play enough of it to tell if it's going the way we pictured. That starts with the first idea and goes all the way through helping people play, putting out updates, and figuring out what to work on next.
 
-Use the [Project Bible template](game-bible-template.md) to keep the decisions for your own game. The [Demo](../demo.html) follows one worked project from scope through feedback and includes a proposed scale trial.
+Use the [Builder project template](game-bible-template.md) to keep the decisions for your own game. The [Demo](../demo.html) follows one worked project from scope through feedback and includes a proposed scale trial.
 
 Choose a [Work mode](project-phases.md) for what you want to do today. In each chapter, read **Work mode instructions** to see what to focus on and what to leave behind. Keep exploration findings and Grilling answers as working records. After Grilling and Plan, draft the chapters for the agreed scope and make a [concept board](concept-boards.md) for each applicable chapter before building. During Build, update the relevant chapters with what you make, what changes, and what you verify.
 
@@ -12,7 +12,7 @@ Work through the chapters in order for the current playable scope. Each chapter 
 
 Start with what you want the player to experience in one moment. Name what they'll notice, what they can do, and what tells them it worked. For example, a player walks up to the bed, sees they can lie down, and watches their character settle onto the mattress. Use that moment to see whether the rules, art, and engine work together.
 
-Before starting a chapter, read its completion check and link the earlier output you'll use. In the project Bible, record the output someone can open or run, the expected result, what you observed, and the build or device when it matters. Name the next action and who owns it. For a decision chapter, the output can be a written decision with a reason. For a build chapter, link the working artifact and the check that exercised it. Mark unfinished checks open and return to the earliest one the next piece depends on. If a chapter does not apply to this release, record why.
+Before starting a chapter, read its completion check and link the earlier output you'll use. In the project overview, record the output someone can open or run, the expected result, what you observed, and the build or device when it matters. Name the next action and who owns it. For a decision chapter, the output can be a written decision with a reason. For a build chapter, link the working artifact and the check that exercised it. Mark unfinished checks open and return to the earliest one the next piece depends on. If a chapter does not apply to this release, record why.
 
 Embed every image generated for the project in the chapter where it was made or discussed. Save the image in the project and put it next to the decision, asset, or result it illustrates. Give it useful alt text and a short caption explaining its purpose and current status. Link the source or prompt and reuse the same file when a later chapter needs it. Follow [Keep full-resolution artwork](concept-boards.md#keep-full-resolution-artwork) when making and saving those visuals. Open the rendered chapter to confirm the image loads. For chapters that change the playable build, record what you tried, the result, and what the next chapter can build on.
 
@@ -22,7 +22,7 @@ Embed every image generated for the project in the chapter where it was made or 
 
 - **Explore** · Compare who the project could serve, what they would come for, and which moment would show the promise.
 - **Grilling** · Agree on the audience, target devices, player promise, one representative moment, and what the first release includes. Save the creator’s approved visual reference and one prediction you can observe in play.
-- **Plan** · Open the project folder and initialize or locate Git. Set up the project Bible and task list, map the folders in the README, and turn the agreed scope and prediction into a release brief and first tasks.
+- **Plan** · Open the project folder and initialize or locate Git. Set up the project overview and task list, map the folders in the README, and turn the agreed scope and prediction into a release brief and first tasks.
 - **Concept Generation** · Show the signature scene or app outcome in the lead panel. Compare related visual directions or show the other scenes or screens that establish the scope. [Chapter concept board](concept-boards.md)
 - **Build** · Save the starting revision, chosen art references, and release brief. Keep the runnable candidate and its entry point tied to the milestone in the brief.
 - **Testing** · Watch someone from the intended audience try the representative moment. Record what they did, whether it matched the prediction, and what needs to change.
@@ -36,9 +36,9 @@ Embed every image generated for the project in the chapter where it was made or 
 
 ### Kick off the project
 
-Start each new Project Bible with Vision & Scope. If you're working with an agent, use Project Bible and Grill with Docs together. Read the project notes and check the repository first, then use the chat pop-out to work through decisions in rounds. Put the recommended choice first and explain what each realistic option changes. Ask the next set of questions after the answers it depends on are in.
+Start each new Builder project with Vision & Scope. If you're working with an agent, use Builder project and Grill with Docs together. Read the project notes and check the repository first, then use the chat pop-out to work through decisions in rounds. Put the recommended choice first and explain what each realistic option changes. Ask the next set of questions after the answers it depends on are in.
 
-Save agreed decisions in the project's Bible as you go. Keep a short glossary in `CONTEXT.md` as the project's terms settle. Once the owner confirms the player promise, audience, platforms, visual direction, first playable, and how we'll check it, use that scope to start the Design Document. Keep the open decisions visible so the next person knows what still needs an answer.
+Save agreed decisions in the project overview as you go. Keep a short glossary in `CONTEXT.md` as the project's terms settle. Once the owner confirms the player promise, audience, platforms, visual direction, first playable, and how we'll check it, use that scope to start the Design Document. Keep the open decisions visible so the next person knows what still needs an answer.
 
 
 When I'm picturing a game, I usually have more ideas than I can use in the first release. I want to get far enough with one of them that I can put the game in someone's hands and see what they do. That means agreeing on who we're making it for, what they'll get to do, and what we can finish well enough for them to try.
@@ -51,11 +51,11 @@ Keep a short source record with the author or organization, original link or fil
 
 ### Project folders and Git
 
-Use the [project Bible setup instructions](https://bible.ourstuff.space/AGENTS.md) to keep a local copy of the shared guide, templates, and assets that you can update from the main Bible.
+Use the [project overview setup instructions](https://bible.ourstuff.space/AGENTS.md) to keep a local copy of the shared guide, templates, and assets that you can update from the main project.
 
 I set up the project folder while the idea is still small. When I come back to it, or ask an agent to pick it up, I want us both looking at the same files and history. Run `git status` from the game folder. If Git is already set up, confirm the root with `git rev-parse --show-toplevel` and use that repository. For a new project, run `git init` in the game folder.
 
-Put a short folder map in the README. I might start with scenes, objects, and interface code in `src/`, original art and sound in `assets/`, and the Project Bible and decisions in `docs/`. Give the sandbox and tests a place in the map when you add them. If the engine puts things somewhere else, record where they actually live so the next person can find them.
+Put a short folder map in the README. I might start with scenes, objects, and interface code in `src/`, original art and sound in `assets/`, and the Builder project and decisions in `docs/`. Give the sandbox and tests a place in the map when you add them. If the engine puts things somewhere else, record where they actually live so the next person can find them.
 
 Stage the README and first notes with `git add`, look over what you staged, and save that starting point with `git commit`. Keep credentials and local engine caches out of Git. If you use GitHub, I start with a private repository unless the owner wants it public. Confirm the remote and its visibility before you push. [GitHub’s setup walkthrough](https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github)
 
@@ -68,7 +68,7 @@ A phone and a desktop can deliver the same experience with different controls. I
 
 Ask the creator, “Picture one moment that shows what you're trying to make. What do you see in your mind’s eye?” Start with their description of a scene in the game or a screen in the software. Ask which details give it the feeling they want. If they bring a reference, ask what they see in it that belongs in their project.
 
-Show the creator one sheet with six labeled art-style panels. Use the same scene, characters, and action across the panels so they can compare how each style feels in the game. Ask them which direction they want and what they would keep or change. Make another six-panel sheet with variations closer to that direction. Repeat until the look matches what they pictured. Save the sheets, feedback, and chosen style in the project Bible.
+Show the creator one sheet with six labeled art-style panels. Use the same scene, characters, and action across the panels so they can compare how each style feels in the game. Ask them which direction they want and what they would keep or change. Make another six-panel sheet with variations closer to that direction. Repeat until the look matches what they pictured. Save the sheets, feedback, and chosen style in the project overview.
 
 Embed the chosen image in this chapter beside the creator's description and the details they want to carry forward. If the conversation pauses, save the latest image as a draft and record what still needs their reaction. Use the chosen image as a reference when you sketch the interface and make the assets.
 
@@ -90,7 +90,7 @@ For an open-source project, look at the running product as well as its source, d
 
 If I were building a task board, I'd look at how [Kanboard](https://github.com/kanboard/kanboard), an open-source app, handles moving a task between columns. That gives me something to check in the Development Sandbox, where I'd try moving a task and refreshing the board to see whether it stayed put. I'd also look at how [Trello](https://support.atlassian.com/trello/docs/getting-started-with-trello-video-demo/), a closed-source service, introduces a first board. I'd use that to decide what to explain in the Design Document and what to leave for Demo, Manual & Wiki. I could then watch someone add and move a card to see where they need help.
 
-As you work through the Bible, bring each reference back when you get to the decision it informs. It might give you a workflow to try in a playtest, a feature to leave out of the first release, or a way to explain the product when you launch.
+As you work through the project, bring each reference back when you get to the decision it informs. It might give you a workflow to try in a playtest, a feature to leave out of the first release, or a way to explain the product when you launch.
 
 ### First playable milestone and release scope
 
@@ -104,7 +104,7 @@ Describe the experience you're aiming for from the player's seat. What do they n
 
 Some choices are easier to make with the game in front of you. If I can't tell whether a route is clear on a phone, I write down who will check it, what they need to build to try it, and what other work depends on the answer. That gives us something to do when we get to the question.
 
-When the questions will take more than one session or one answer changes what we can work on next, use [Wayfinder](game-development-playbook.md#work-through-open-decisions). Give the map one destination, then write a decision ticket for each question you can already name. Put questions that still depend on what you learn under Not yet specified. Link the map from the project's Bible so the next person can pick up a question that's ready.
+When the questions will take more than one session or one answer changes what we can work on next, use [Wayfinder](game-development-playbook.md#work-through-open-decisions). Give the map one destination, then write a decision ticket for each question you can already name. Put questions that still depend on what you learn under Not yet specified. Link the map from the project overview so the next person can pick up a question that's ready.
 
 ### Complete when
 
@@ -718,18 +718,20 @@ When I bring somebody into a project, I want to give them a real piece of the ga
 
 ### Coordinate contributors in rounds
 
-Use short, individual questionnaires when several contributors need to weigh in on the same decisions and you need to hear from each person before choosing what to do. Use the [Project Bible questionnaire style](#style-project-bible-questionnaires) when building the form.
+Use short, individual questionnaires when several contributors need to weigh in on the same decisions and you need to hear from each person before choosing what to do. Use the [Builder questionnaire style](#style-project-bible-questionnaires) when building the form.
 
 1. **Set up the round.** Name the coordinator and who can make decisions. Agree on the channel contributors should use. If an agent coordinates an authorized exchange, have it introduce itself as an agent and use the agreed channel and scope. Give each contributor a form with the shared questions and any questions their role calls for. Send one round at a time.
 2. **Give everyone enough context to answer.** In each form, include a factual update on what the coordinator is doing and a brief account of what each contributor is working on. If a role or next step is still open, say so. Label peer summaries as shared project context and explain that they show what teammates are working on and how their work relates to the round. Share the approved context with everyone involved, with detail suited to each role. Distinguish reported progress, proposals, open questions, and confirmed decisions.
-3. **Save the exact round in the owning Bible.** Before sending, save the round as shown, including the exact question text, choices, note prompts, explanations, and recipient variants. Link it from the relevant chapter. Keep individual access links and submissions in the authorized private records. Give contributors a way to revisit their own answers, and give the coordinator one authorized place to see replies, pending responses, summaries, and decisions.
-4. **Carry the answers forward.** As replies come in, enter confirmed decisions in the relevant Bible chapters and record who owns each open follow-up. Ask the next round about what is still open. If everyone agrees to try a practice handoff but gives different times, keep the handoff in the recap and ask which time works and who can run it. Share the updated, approved context with the group and keep earlier answers available to their authors. Agree on a first task and the evidence the contributor will bring back.
+3. **Save the exact round in the owning project.** Before sending, save the round as shown, including the exact question text, choices, note prompts, explanations, and recipient variants. Link it from the relevant chapter. Keep individual access links and submissions in the authorized private records. Give contributors a way to revisit their own answers, and give the coordinator one authorized place to see replies, pending responses, summaries, and decisions.
+4. **Carry the answers forward.** As replies come in, enter confirmed decisions in the relevant project chapters and record who owns each open follow-up. Ask the next round about what is still open. If everyone agrees to try a practice handoff but gives different times, keep the handoff in the recap and ask which time works and who can run it. Share the updated, approved context with the group and keep earlier answers available to their authors. Agree on a first task and the evidence the contributor will bring back.
 
-### Style Project Bible questionnaires
+<a id="style-project-bible-questionnaires"></a>
+
+### Style Builder questionnaires
 
 Use the [questionnaire layout reference](questionnaire-layout.md) for the round picker, conversation, and bottom action on desktop and phone.
 
-Match the Project Bible 2.0 reader on every web questionnaire for the Bible. Use dark masthead chrome, a lavender title band, pale paper, dark ink, purple primary actions, and gold selected states. Keep Instrument Serif for display titles and DM Sans for controls and form text. Carry the style through the introduction, questions, review before sending, submitted answers and history, and coordinator review.
+Match the Builder reader on every web questionnaire for the project. Use dark masthead chrome, a lavender title band, pale paper, dark ink, purple primary actions, and gold selected states. Keep Instrument Serif for display titles and DM Sans for controls and form text. Carry the style through the introduction, questions, review before sending, submitted answers and history, and coordinator review.
 
 - Make the recipient’s name the strongest label on their form. Put the project and round below it, with a realistic time estimate that includes reading the context, answering, and reviewing before sending. Time a walkthrough of the actual round and allow for the choices and notes it asks people to consider.
 - Put the question and choices ahead of supporting controls. Keep a short **Why we’re asking** note beneath each question, with its choices and optional note prompt. Explain what the answer will help the team decide or do. For example: “We’re deciding where to put the intake line so people waiting for repairs don’t block the work tables.”
@@ -896,7 +898,7 @@ In the prototype, give someone a regular catch and a trophy catch. See if they f
 
 Keep a Feedback Markdown file with the project. Use it for what people and agents say during development and after launch, including feedback that comes in outside the engagement plan. Append every item in entry order. Record the date and time it was entered with a time zone offset, the source, and the part of the project they were responding to. Quote their words when available or mark a summary as a paraphrase. Link any follow-up or decision to the entry so we can see what we heard and what we did about it.
 
-Use [Feedback](feedback.md) beside Joe’s Notes in Tutorial for feedback about this shared Bible. Link each project’s Feedback and Changelog files from its Bible. Add a timestamped changelog entry when you finish a meaningful change and link the feedback that prompted it.
+Use [Feedback](feedback.md) beside Joe’s Notes in Tutorial for feedback about this shared projects. Link each project’s Feedback and Changelog files from its project. Add a timestamped changelog entry when you finish a meaningful change and link the feedback that prompted it.
 
 ### What people said or did
 
@@ -931,7 +933,7 @@ You've shipped something that works. Now you want more people to use it, more pe
 ### What to carry forward
 
 1. Bring the shipped version or operating process, the promise from Vision & Scope, and evidence from Engagement & Feedback. If you have interest but no evidence the intended people can get the outcome, test that first.
-2. Keep the plan and result for each round in [Scale trial record](game-bible-template.md#scaling "Copy this record for each increment.") in the project Bible. Put the next open check in the Task List.
+2. Keep the plan and result for each round in [Scale trial record](game-bible-template.md#scaling "Copy this record for each increment.") in the project overview. Put the next open check in the Task List.
 3. Carry a changed promise into Vision & Scope. For the next round, start from the size and process you kept. Save failed trials as evidence of what happened.
 
 ### Run one scale trial
@@ -956,6 +958,6 @@ You've shipped something that works. Now you want more people to use it, more pe
 
 ### Complete when
 
-When you run a trial, the project Bible links the baseline and pilot evidence, records the target and actual result against the agreed limits, and names the owner and the expand, hold, or back-out decision. The operator can show how to stop the trial and recover affected work. Leave any claim beyond the trial conditions unverified. If you choose to stay at the current size, record the reason and what evidence would reopen the decision.
+When you run a trial, the project overview links the baseline and pilot evidence, records the target and actual result against the agreed limits, and names the owner and the expand, hold, or back-out decision. The operator can show how to stop the trial and recover affected work. Leave any claim beyond the trial conditions unverified. If you choose to stay at the current size, record the reason and what evidence would reopen the decision.
 
 For the sources behind the trial and more examples, see [Scaling research notes](scaling-research.md "Primary sources and examples from business, software, and games.").
