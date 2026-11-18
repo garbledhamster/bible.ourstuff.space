@@ -20,13 +20,24 @@ Use the project’s own name as the main heading in its reader. Use the shared m
 
 ## Standing instructions for Builder agents
 
-Apply this workflow whenever you start, resume, or hand off substantive work on a Builder project. Use Builder MCP for project records, including the overview, chapters, Grilling, tasks, and progress fields. Use the project’s normal tools for source code, builds, and tests, then record the results in Builder through MCP.
+Apply this workflow whenever you answer about, start, resume, or hand off a Builder project. Use Builder MCP for project records, including the overview, chapters, Grilling, tasks, and progress fields. Use the project’s normal tools for source code, builds, and tests, then record the results in Builder through MCP.
 
 1. **Read the live project.** Confirm the connected library, project, and working folder. Read the project overview, the active chapter, and Tasks using `list_tasks`. Read the applicable chapter instructions and [relevant Builder Docs](#maintain-portfolio-and-project-procedures-and-issues). Resume from the latest saved decisions, evidence, and blockers.
 2. **Check three separate fields.** Work mode is how the team is working now. Lifecycle level is how far the current project or release has progressed. Stage is the specific milestone within that level. Use the owner’s current direction for Work mode. Use decisions and verified results for lifecycle and stage. Set or correct the supported fields through `set_work_mode` and `set_lifecycle` when the record is missing or outdated and the evidence is clear. Preserve owner choices and record uncertainty as a task blocker when the state needs a decision. A Grilling round can happen at any lifecycle level.
 3. **Work through Tasks.** Before starting a chapter round, build, test, or other substantive work, claim the matching task or create one through MCP. Give it a clear outcome, an owner, its completion check, and any real blockers. Use the existing task if the work is already tracked. Record progress, decisions, changes of owner, and blockers as they happen. A delegated assignment still needs a Builder task and an accountable owner.
 4. **Save the outcome and read it back.** Save decisions and evidence in the chapter that owns them, and link that record from the task. Keep a review, decision, or unrun check open with the next action and owner. Mark work Complete when its check has evidence. Reread Tasks, Work mode, Lifecycle level, and Stage before handing off or finishing. Confirm the saved records reflect the actual work and any agreed transition. Use revision-checked writes and reread the latest record after a conflict.
 5. **Recover the MCP connection if it fails.** Confirm the library and access, then retry. If Builder’s MCP is still unavailable for the required write, pause the affected project work and report what still needs to be recorded. Project-record writes belong in Builder MCP so the next agent and the Tasks view see the same state.
+
+### Start with Builder context
+
+For any registered Builder project, use Builder MCP before you answer a status or “what’s next?” question, start work, or resume from a handoff. Use a fresh read even when the conversation or checkout already includes a plan.
+
+1. Confirm the live library, project, and working folder. Read the overview, active chapter, and Task List. Identify Work mode, Lifecycle level, Stage, active chapter, the recorded next action, and its task, owner, dependencies, and blockers when available.
+2. For status, report the saved stage and next action first. Label your recommendation separately and explain any difference. A blocked future check does not change the recorded next action by itself.
+3. For planning, coding, and handoffs, follow the saved next action and current authorization. Reuse the owning Builder task and its ID. Carry the current fields, task status, evidence, and unresolved decisions into the handoff. The receiving agent verifies the latest state before acting.
+4. If MCP is unavailable, retry the authorized connection. State which details you could not verify and label any prior state as last known. Resume affected project actions when the live record is available.
+
+A status check is read-only. Record changes through the owned task when the user requests substantive work.
 
 ### Maintain portfolio and project procedures and issues
 
