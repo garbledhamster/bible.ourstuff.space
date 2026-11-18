@@ -7,6 +7,8 @@ description: Use when planning, resuming, or verifying a game or software projec
 
 ## Find the project and its overview
 
+For a registered project, start with the live Builder MCP connection and follow the standing instructions below. Use the checkout and setup steps here to find source code, read pinned references, or register a new project.
+
 1. Start from the user's active project checkout. Read its README and agent instructions. Find the project overview, browser reader, and recorded shared guide path. Resolve the skill directory link before opening its relative resources. In a clone of the shared guide, use this checkout's `docs/resources/` and `docs/AGENTS.md`. In a project with a shared submodule, use those same paths inside the submodule.
 2. Read `agent-index.md` and the active chapter in `game-bible-guide.md` from that revision. Use their linked templates, tickets, skills, and examples. Read `joes-notes.md` for interface work. If no shared copy exists yet, use the [published resources](https://bible.ourstuff.space/resources/agent-index.md) and [setup instructions](https://bible.ourstuff.space/AGENTS.md).
 3. For setup or refresh, follow the project's documented command or the shared guide’s `docs/AGENTS.md`. Initialize a pinned submodule on a fresh checkout. Refresh an existing copy when the user wants newer resources and the submodule is clean. Record the new shared revision with the project.
@@ -16,9 +18,31 @@ Keep the project’s purpose and direction in a short paragraph under **Mission*
 
 Use the project’s own name as the main heading in its reader. Use the shared masthead stylesheet. Link the reader and active chapter when showing the user an update.
 
+## Standing instructions for Builder agents
+
+Apply this workflow whenever you start, resume, or hand off substantive work on a Builder project. Use Builder MCP for project records, including the overview, chapters, Grilling, tasks, and progress fields. Use the project’s normal tools for source code, builds, and tests, then record the results in Builder through MCP.
+
+1. **Read the live project.** Confirm the connected library, project, and working folder. Read the project overview, the active chapter, and Tasks using `list_tasks`. Read the applicable chapter instructions and the relevant project and portfolio procedures and issues. Resume from the latest saved decisions, evidence, and blockers.
+2. **Check three separate fields.** Work mode is how the team is working now. Lifecycle level is how far the current project or release has progressed. Stage is the specific milestone within that level. Use the owner’s current direction for Work mode. Use decisions and verified results for lifecycle and stage. Set or correct the supported fields through `set_work_mode` and `set_lifecycle` when the record is missing or outdated and the evidence is clear. Preserve owner choices and record uncertainty as a task blocker when the state needs a decision. A Grilling round can happen at any lifecycle level.
+3. **Work through Tasks.** Before starting a chapter round, build, test, or other substantive work, claim the matching task or create one through MCP. Give it a clear outcome, an owner, its completion check, and any real blockers. Use the existing task if the work is already tracked. Record progress, decisions, changes of owner, and blockers as they happen. A delegated assignment still needs a Builder task and an accountable owner.
+4. **Save the outcome and read it back.** Save decisions and evidence in the chapter that owns them, and link that record from the task. Keep a review, decision, or unrun check open with the next action and owner. Mark work Complete when its check has evidence. Reread Tasks, Work mode, Lifecycle level, and Stage before handing off or finishing. Confirm the saved records reflect the actual work and any agreed transition. Use revision-checked writes and reread the latest record after a conflict.
+5. **Recover the MCP connection if it fails.** Confirm the library and access, then retry. If Builder’s MCP is still unavailable for the required write, pause the affected project work and report what still needs to be recorded. Project-record writes belong in Builder MCP so the next agent and the Tasks view see the same state.
+
+### Grill the chapters through the lifecycle
+
+At each lifecycle level, work through the chapters that apply to the current scope. Start from each chapter’s purpose, prior decisions, and the project’s agreed direction. Ask what needs to be decided or proved now, what the chapter must produce, and what the next chapter or level needs from it. Save the question and attributed answer in Grilling, the accepted decision in the chapter, and the resulting work in Tasks. Carry forward the original reason and evidence so later questions develop the same project.
+
+- **Identification** establishes who the project serves, what it should do, and the first outcome worth proving.
+- **Planning** turns the decisions into chapter outputs, owners, dependencies, and checks for the agreed scope.
+- **Staging** checks that the design, materials, environments, and handoffs are ready for the work that follows.
+- **Building / Execution** uses the work and tests to answer chapter questions about what is actually working and what still needs to change.
+- **Closing** checks acceptance, delivery, and follow-up ownership using the evidence each chapter produced.
+
+Use the chapter’s completion criteria and current evidence to decide when to advance. Record why a chapter is outside the current scope when that matters to the handoff. Revisit decisions when new evidence changes them and update the affected tasks. Use [Work modes](../project-phases.md) for the next activity and [the Task List workflow](../task-list-workflow.md) for task details.
+
 ## Follow the project’s Work mode
 
-At the start of each turn that works on the project, including when resuming a conversation, reread the Work mode at the top of the project overview. It may have changed in the reader since your last turn. Use the mode the owner selected and the chapter they’re working on. A request in chat to use another mode takes precedence for that work. Suggest a switch when it would help, and save a new mode when the owner asks you to change it.
+Follow the saved Work mode and the owner’s current direction. Use the chapter’s Work mode instructions to choose the next action.
 
 For a new project, start in **1. Explore** to find where the idea could improve. Follow the [Explore playbook](../project-phases.md#explore) and save the findings in the owning chapter before asking the creator to decide in Grilling. Read the [recommended Work mode order](../project-phases.md) and the active chapter’s **Work mode instructions**. In Grilling, explore options and help the creator reach a decision. In Plan, use [Auto Plan](../auto-plan/SKILL.md) to review the whole release, draft the applicable chapters, and add chapter tasks for the current lifecycle level and stage. Prepare the Concept Generation handoff. In [Concept Generation](../project-phases.md#concept-generation), turn every applicable chapter’s desired result into a [concept board](../concept-boards.md). Use one wide lead image above four captioned panels. Save the [full-resolution artwork](../concept-boards.md#keep-full-resolution-artwork), visual specifications, and creator’s approval with the chapter. In Build, implement the approved concepts and run the checks needed to keep working. In Testing, verify the complete candidate. In Maintenance, use feedback to guide and verify updates. Update the owning chapters as the work changes, with the actual result, decisions, and checks. Link larger records and name the next action and owner.
 
@@ -29,12 +53,12 @@ In Plan, use the Task List for chapter planning work. When the team is ready to 
 Give each independently playable or verifiable slice its own task. Put concrete build and verification steps under that task as subtasks. Write them as instructions someone coming into the project can act on. Use the real blockers, and leave a task open until its check has evidence. Update the project when a design choice, reference, blocker, or check changes. [Plan and work through tasks](../task-list-workflow.md)
 
 
-Read [Work through the Task List](../task-list-workflow.md) when picking up or updating tasks. Edit the project’s Markdown file directly. Check the **Blockers** field before starting work, use **In progress** when you pick up a task, and record the result with evidence before marking it **Complete**. Write meaningful verified changes into the project’s Changelog and link the task or its evidence.
+Read [Work through the Task List](../task-list-workflow.md) when picking up or updating tasks. Use Builder MCP to read and update the task. Check the **Blockers** field before starting work, use **In progress** when you pick up a task, and record the result with evidence before marking it **Complete**. Write meaningful verified changes into the project’s Changelog and link the task or its evidence.
 
-- At start, read the checklist recorded in the project README. The default is `docs/task-list.md`. If a project has no checklist, follow the setup instructions and seed it with confirmed work for the active release. In the shared guide checkout, use [the Island Post checklist](../island-post/task-list.md) for the worked example.
+- At start, read the connected project’s Task List through Builder MCP. The default is `docs/task-list.md`. If a project has no checklist, follow the setup instructions and seed it with confirmed work for the active release. In the shared guide checkout, use [the Island Post checklist](../island-post/task-list.md) for the worked example.
 - Group actionable tasks under their project chapter headings, in chapter order. For Markdown checklists, use `- [ ]` for open work and `- [x]` for verified work. Keep an existing editable task table and its asset links where the project uses one. Add a short status such as **Ready**, **In progress**, **Waiting**, or **Later** when it helps. For waiting work, say who or what can unblock it. Link existing tickets and completion evidence from the task.
-- Update the checklist when work starts, a dependency or owner changes, or a check passes. Before handing off, reread the file and update the affected tasks while preserving other contributors’ entries. Keep completed tasks checked with their evidence. Leave unverified tasks open.
-- When someone asks for the task list, read the current file and show its chapter headings and checkboxes inline in chat. Include the relevant statuses, blockers, and the browser link. When the request is about one chapter, show that chapter’s tasks.
+- Update the checklist when work starts, a dependency or owner changes, or a check passes. Before handing off, reread Tasks through MCP and update the affected tasks while preserving other contributors’ entries. Keep completed tasks checked with their evidence. Leave unverified tasks open.
+- When someone asks for the task list, use MCP to read the current Tasks and show its chapter headings and checkboxes inline in chat. Include the relevant statuses, blockers, and the browser link. When the request is about one chapter, show that chapter’s tasks.
 
 ## Work the chapter
 

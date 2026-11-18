@@ -22,13 +22,10 @@ Open a task and use **Add subtask** for each build instruction or check. Edit or
 3. If work stops on a dependency, use **Blocked** and record the missing task, decision, or evidence in **Blockers**. Link the dependency if possible and say who can clear it when known. Use **Hold** for work paused by choice and **Cancelled** for work the project has dropped.
 4. Use **Complete** after you verify the result. Keep the task in the list and link its evidence. For a meaningful project change, add a dated entry to the project’s `changelog.md` with what changed, how you checked it, and a link to the task or its evidence. Link the entry back from the task when it helps someone follow the change.
 
-## Edit from a project checkout
+## Use Builder MCP for agent work
 
-Agents can edit the project file named in its README, usually `docs/task-list.md`. Keep the existing checklist or table format. Reopen or refresh the browser list to load agent edits. Reread the file just before editing and make a targeted change so you keep other contributors’ work. For a blocker, use a separate line in a checklist item or add ` · **Blockers:** …` at the end of a table row’s **Next action** cell, before the assignees comment.
+Read the project’s live tasks with `list_tasks`. Use `create_task` and `update_task` with the current revision and a unique operation ID. Use the existing ticket ID and keep the saved subtasks and assignees. Use `update_roster` for authorized roster changes. After a conflict, read the current Tasks before retrying. If MCP is unavailable, reconnect before making changes to project records. Follow the [standing instructions](project-bible/SKILL.md#standing-instructions-for-builder-agents) whenever you start, resume, or hand off work.
 
-In a checklist, keep the status and short next action indented under the task. On completion, set the status to **Complete** and check the box.
-
-```markdown
 ## Audio Engineering
 
 - [ ] Check the mix on a phone speaker.

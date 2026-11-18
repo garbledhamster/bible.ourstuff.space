@@ -20,6 +20,8 @@ You can switch to any mode at any time. The Work mode lives above the chapters i
 
 Record the project’s **Lifecycle level** as Identification, Planning, Staging, Building / Execution, or Closing. Record its **Stage** as the current milestone or progress within that level. For example, a release can be at Planning, with the release definition in progress, while the team uses Grilling to resolve one more decision. Use the actual release and evidence to set these fields. Changing Work mode does not change them.
 
+Read the [standing instructions](project-bible/SKILL.md#standing-instructions-for-builder-agents) for saving and verifying all three fields through MCP and working through chapter questions at each lifecycle level.
+
 ## Choose how to read a chapter
 
 Open a chapter and use **Layout** in **Review**. **Default** opens the regular chapter view. **Editorial brief** puts the prose and a section index together. **Illustrative** gives the chapter’s existing images, media, and linked resources more room. **Architect** lets you expand and collapse sections. **Build handoff** puts the task sheet first so you can see what’s remaining or complete.
