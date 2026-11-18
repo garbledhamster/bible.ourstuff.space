@@ -9,7 +9,7 @@ Use [Auto Plan](auto-plan/SKILL.md) to add or update tasks for the project’s c
 ## Turn an agreed plan into work
 
 1. Use `to-spec` to write the player or user problem, the agreed solution, the implementation decisions, and what proves the result. Save the spec in the project overview and link it from the owning chapter.
-2. Use `to-tickets` to give each playable or verifiable slice its own ticket. Add that ticket to the project’s Task List. Keep any existing outside issue link on the same task so agents can find the discussion from the project.
+2. Use `to-tickets` for each independently verifiable implementation slice. Save each through Builder MCP and use its saved ID in any authorized tracker. Follow [chapter task and implementation ticket rules](project-bible/SKILL.md#distinguish-chapter-tasks-from-implementation-tickets) and link the records in both directions.
 3. Write what the next agent should build, what they should read or look at, what truly blocks them, and how to verify the result. Put concrete steps in subtasks. Mark independent work as Ready and name the dependency for blocked work.
 4. For a small side project, start with a slice that works from setup through result. Add the next slices through the same flow. Use references and prototypes to explain the work, and keep the project current when the plan changes.
 
@@ -26,6 +26,11 @@ Open a task and use **Add subtask** for each build instruction or check. Edit or
 
 Read the project’s live tasks with `list_tasks`. Use `create_task` and `update_task` with the current revision and a unique operation ID. Use the existing ticket ID and keep the saved subtasks and assignees. Use `update_roster` for authorized roster changes. After a conflict, read the current Tasks before retrying. If MCP is unavailable, reconnect before making changes to project records. Follow the [standing instructions](project-bible/SKILL.md#standing-instructions-for-builder-agents) whenever you start, resume, or hand off work.
 
+## Task List Markdown reference
+
+These examples describe the stored format. Agents use the Builder MCP tools above for project edits.
+
+```markdown
 ## Audio Engineering
 
 - [ ] Check the mix on a phone speaker.
@@ -35,7 +40,7 @@ Read the project’s live tasks with `list_tasks`. Use `create_task` and `update
   <!-- assignees: ["Joe","Kal"] -->
 ```
 
-In an existing four-column task table, edit the **Status** and **Next action** cells. If a status already ends with a `<!-- task:… -->` marker, keep its ID and kind and set the final flag to `1` for complete or `0` for open, held, blocked, or cancelled work.
+In a four-column task table, **Status** and **Next action** hold progress and the next step. The `<!-- task:… -->` marker stores the ID, kind, and completion flag. The flag is `1` for complete and `0` for open, held, blocked, or cancelled work.
 
 ```markdown
 | Asset | Task | Status | Next action |
